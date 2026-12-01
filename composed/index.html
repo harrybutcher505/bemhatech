@@ -7,7 +7,7 @@
   <meta name="description" content="Most job seekers apply to postings. Composed helps you reach out before a job exists — find 10 target companies where your story fits now, spot trigger events, find the decision maker, and send an email that gets a reply." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
 
@@ -217,41 +217,19 @@
     <h2>Join the Composed beta</h2>
     <p>Free while in beta · Mac &amp; Windows · We'll email you if there is a place</p>
 
-    <form class="beta-form" name="composed-beta" method="POST" action="/composed/thanks.html" data-netlify="true" netlify-honeypot="company-website">
-      <input type="hidden" name="form-name" value="composed-beta" />
-      <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off" /></label></p>
-
-      <label for="beta-name">Your name</label>
-      <input id="beta-name" name="name" type="text" autocomplete="name" required />
-
-      <label for="beta-email">Email</label>
-      <input id="beta-email" name="email" type="email" autocomplete="email" required />
-
-      <label for="beta-country">Country you are job hunting in</label>
-      <input id="beta-country" name="country" type="text" autocomplete="country-name" required />
-
-      <label for="beta-role">Current or target role</label>
-      <input id="beta-role" name="role" type="text" autocomplete="organization-title" placeholder="e.g. Product Manager" required />
-
-      <label for="beta-computer">Your computer</label>
-      <select id="beta-computer" name="computer" required>
-        <option value="">Choose one</option>
-        <option>Mac</option>
-        <option>Windows</option>
-      </select>
-
-      <label for="beta-status">Where are you in your job search?</label>
-      <select id="beta-status" name="job-search" required>
-        <option value="">Choose one</option>
-        <option>Actively applying</option>
-        <option>Open to the right role</option>
-        <option>Just curious</option>
-      </select>
-
-      <label class="check"><input type="checkbox" name="consent" value="yes" required /> <span>Bemhatech may store these details and email me about the Composed beta. See the <a href="/composed/privacy.html">Privacy Policy</a>.</span></label>
-
-      <button type="submit" class="btn-primary">Register interest</button>
-    </form>
+    <div class="beta-form beta-mail">
+      <p>Email us these details:</p>
+      <ul>
+        <li>Your name</li>
+        <li>Country you are job hunting in</li>
+        <li>Current or target role</li>
+        <li>Mac or Windows</li>
+        <li>Actively applying, open to the right role, or just curious</li>
+      </ul>
+      <a class="btn-primary" href="mailto:harry@bemhatech.nl?subject=Composed%20beta&amp;body=Name%3A%0ACountry%20I%20am%20job%20hunting%20in%3A%0ACurrent%20or%20target%20role%3A%0AMac%20or%20Windows%3A%0AJob%20search%20(actively%20applying%20%2F%20open%20%2F%20curious)%3A%0A">Register by email</a>
+      <p class="beta-address">Button not working? Write to <strong>harry@bemhatech.nl</strong> with the subject <strong>Composed beta</strong>.</p>
+      <p class="beta-address">We use your details only for the Composed beta. See the <a href="/composed/privacy.html">Privacy Policy</a>.</p>
+    </div>
 
     <p class="beta-note">To use Composed you'll need your own Anthropic API key. You pay Anthropic directly; a typical application costs a few cents. Composed is a desktop app and does not run in a browser.</p>
   </section>

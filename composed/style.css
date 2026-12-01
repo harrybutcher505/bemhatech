@@ -404,3 +404,9 @@ a.logo { text-decoration: none; }
   footer { flex-direction: column; gap: 12px; padding: 24px 16px; text-align: center; }
   footer div { flex-wrap: wrap; justify-content: center; }
 }
+.beta-mail { align-items: stretch; font-size: 14px; }
+.beta-mail ul { padding-left: 20px; margin-bottom: 8px; color: var(--muted); }
+.beta-mail .btn-primary { text-align: center; }
+.download .beta-mail p { margin: 0; font-size: 14px; }
+.download .beta-mail p.beta-address { font-size: 12px; margin-top: 8px; }
+.beta-mail a:not(.btn-primary) { color: var(--accent); }
